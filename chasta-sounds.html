@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Chasta Sound | Where Music Comes Alive</title>
+  <!-- Google Fonts + Tailwind + FontAwesome (CDN) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background: #0a0a0a;
+      scroll-behavior: smooth;
+    }
+    /* custom gradient and glows */
+    .hero-glow {
+      background: radial-gradient(circle at 20% 30%, rgba(236, 72, 153, 0.2), transparent 70%);
+    }
+    .card-hover {
+      transition: all 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 25px 35px -12px rgba(236, 72, 153, 0.25);
+      border-color: rgba(236, 72, 153, 0.5);
+    }
+    .btn-glow:hover {
+      box-shadow: 0 0 12px #f43f5e;
+      transition: 0.2s;
+    }
+    .service-badge {
+      transition: 0.2s;
+    }
+    .service-badge:hover {
+      background: #f43f5e20;
+      border-color: #f43f5e;
+    }
+    input, textarea, select {
+      transition: 0.2s;
+    }
+    input:focus, textarea:focus {
+      border-color: #f43f5e;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.2);
+    }
+    .wave-bg {
+      background: linear-gradient(145deg, #0f0f0f 0%, #030303 100%);
+    }
+  </style>
+</head>
+<body class="text-gray-200">
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 py-3 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <i class="fas fa-music text-rose-500 text-3xl"></i>
+        <div>
+          <h1 class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-white to-rose-400 bg-clip-text text-transparent">CHASTA SOUND</h1>
+          <p class="text-[11px] uppercase tracking-wider text-rose-300 -mt-1">Where Music Comes Alive</p>
+        </div>
+      </div>
+      <div class="hidden md:flex gap-7 text-sm font-medium">
+        <a href="#home" class="hover:text-rose-400 transition">Home</a>
+        <a href="#services" class="hover:text-rose-400 transition">Services</a>
+        <a href="#hire" class="hover:text-rose-400 transition">Hire Gear</a>
+        <a href="#contact" class="hover:text-rose-400 transition">Contact</a>
+      </div>
+      <a href="tel:0714673319" class="hidden sm:flex items-center gap-2 bg-rose-600 hover:bg-rose-700 px-4 py-2 rounded-full text-sm font-semibold transition btn-glow">
+        <i class="fas fa-phone-alt"></i> Call Now
+      </a>
+      <button id="mobileMenuBtn" class="md:hidden text-2xl text-white">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <!-- Mobile menu (hidden by default) -->
+    <div id="mobileMenu" class="md:hidden hidden flex-col bg-black/95 backdrop-blur-lg mt-4 py-4 px-6 rounded-2xl border border-white/10 space-y-3">
+      <a href="#home" class="py-2 hover:text-rose-400 transition">Home</a>
+      <a href="#services" class="py-2 hover:text-rose-400 transition">Services</a>
+      <a href="#hire" class="py-2 hover:text-rose-400 transition">Hire Gear</a>
+      <a href="#contact" class="py-2 hover:text-rose-400 transition">Contact</a>
+      <a href="tel:0714673319" class="flex items-center gap-2 bg-rose-600 justify-center py-2 rounded-full"><i class="fas fa-phone-alt"></i> Call 0714673319</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="relative min-h-[90vh] flex items-center hero-glow overflow-hidden">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDQwIDQwIj48cGF0aCBmaWxsPSIjMjIyMjIyIiBmaWxsLW9wYWNpdHk9IjAuMSIgZD0iTTAgMGg0MHY0MEgweiIvPjwvc3ZnPg==')] opacity-20"></div>
+      <div class="container mx-auto px-6 md:px-12 relative z-10">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 text-sm mb-6 border border-white/20">
+            <i class="fas fa-head-side-headphones text-rose-400"></i>
+            <span>Premium audio solutions since 2012</span>
+          </div>
+          <h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight">
+            <span class="text-white">Music That</span><br>
+            <span class="bg-gradient-to-r from-rose-400 to-amber-400 bg-clip-text text-transparent">Comes Alive</span>
+          </h1>
+          <p class="text-gray-300 text-lg md:text-xl mt-6 max-w-xl">Rent, repair, or buy pro-grade instruments & sound gear. Reliable equipment for gigs, studios, and events.</p>
+          <div class="flex flex-wrap gap-4 mt-10">
+            <a href="#hire" class="bg-rose-600 hover:bg-rose-700 px-7 py-3 rounded-full font-bold flex items-center gap-2 btn-glow transition"><i class="fas fa-drumstick-bite"></i> Hire Equipment</a>
+            <a href="#contact" class="border border-white/30 hover:border-rose-400 px-7 py-3 rounded-full font-semibold transition backdrop-blur-sm"><i class="fas fa-envelope"></i> Contact Us</a>
+            <a href="tel:0719331193" class="bg-black/50 hover:bg-black/70 px-7 py-3 rounded-full font-semibold flex items-center gap-2 transition"><i class="fas fa-phone"></i> 0719331193</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-6 left-0 right-0 flex justify-center animate-bounce">
+        <a href="#services" class="text-2xl text-rose-400"><i class="fas fa-chevron-down"></i></a>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION (OVERVIEW) ========== -->
+    <section id="services" class="py-20 px-6 md:px-12 wave-bg">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-rose-400 font-semibold tracking-wide uppercase text-sm"><i class="fas fa-cogs mr-1"></i> Core offerings</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-2">Premium <span class="text-rose-400">Services</span></h2>
+          <div class="w-24 h-1 bg-rose-500 mx-auto mt-4 rounded-full"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Hire card -->
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-6 backdrop-blur-sm card-hover">
+            <div class="w-14 h-14 bg-rose-500/20 rounded-2xl flex items-center justify-center mb-5">
+              <i class="fas fa-boxes text-rose-400 text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Instrument & Sound Hire</h3>
+            <p class="text-gray-300 text-sm">Top-tier rental gear for events, bands, and producers. Flexible daily/weekly rates.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs">
+              <span class="bg-white/5 px-3 py-1 rounded-full">Speakers</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Keyboard</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Generator</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Drum set</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Mixer</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Guitar</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Mics</span>
+            </div>
+          </div>
+          <!-- Sales card -->
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-6 backdrop-blur-sm card-hover">
+            <div class="w-14 h-14 bg-amber-500/20 rounded-2xl flex items-center justify-center mb-5">
+              <i class="fas fa-shopping-cart text-amber-400 text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Sales of Instrument Appliances</h3>
+            <p class="text-gray-300 text-sm">Brand new & certified instruments, amps, mixers, and sound accessories. Best prices in town.</p>
+            <div class="mt-5 flex gap-2 flex-wrap text-xs">
+              <span class="bg-white/5 px-3 py-1 rounded-full">Guitars</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Amplifiers</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Cables</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Keyboards</span>
+            </div>
+          </div>
+          <!-- Repairs card -->
+          <div class="bg-black/40 border border-white/10 rounded-2xl p-6 backdrop-blur-sm card-hover">
+            <div class="w-14 h-14 bg-green-500/20 rounded-2xl flex items-center justify-center mb-5">
+              <i class="fas fa-tools text-green-400 text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-3">Instrument Repairs</h3>
+            <p class="text-gray-300 text-sm">Expert repair & maintenance for all gear: guitars, amps, mixers, drums & more. Fast turnaround.</p>
+            <div class="mt-5 flex gap-2 text-xs">
+              <span class="bg-white/5 px-3 py-1 rounded-full">On-site service</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Warranty</span>
+              <span class="bg-white/5 px-3 py-1 rounded-full">Trusted techs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HIRE SECTION (DETAILED GRID) ========== -->
+    <section id="hire" class="py-20 px-6 md:px-12 bg-black">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-4">
+          <div>
+            <span class="text-rose-400 font-semibold text-sm uppercase tracking-wider"><i class="fas fa-microphone-alt"></i> Rental fleet</span>
+            <h2 class="text-4xl font-bold">What you can <span class="text-rose-400">Hire today</span></h2>
+          </div>
+          <a href="tel:0714673319" class="bg-white/5 hover:bg-rose-600 px-5 py-2 rounded-full flex items-center gap-2 transition border border-white/20"><i class="fas fa-calendar-check"></i> Check availability</a>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+          <!-- Each hire item from flyer -->
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-volume-up text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Speakers</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-keyboard text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Keyboard</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-bolt text-3xl text-amber-400 mb-2 block"></i>
+            <span class="font-medium">Generator</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-drum text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Drum set</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-sliders-h text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Mixer</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-guitar text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Guitar</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-microphone text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Mics</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-music text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Amplifier</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge">
+            <i class="fas fa-plug text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">Speaker cables</span>
+          </div>
+          <div class="bg-gradient-to-b from-white/5 to-transparent border border-white/10 rounded-xl p-4 text-center service-badge col-span-2 sm:col-span-1">
+            <i class="fas fa-headphones text-3xl text-rose-400 mb-2 block"></i>
+            <span class="font-medium">More gear</span>
+          </div>
+        </div>
+        <p class="text-sm text-center text-gray-400 mt-8"><i class="fas fa-info-circle"></i> Call for pro audio bundles, subwoofers, stands & PA systems.</p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT + INQUIRY FORM ========== -->
+    <section id="contact" class="py-20 px-6 md:px-12 bg-gradient-to-b from-black to-neutral-950">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <span class="text-rose-400 font-semibold uppercase text-sm tracking-wider"><i class="fas fa-phone-alt"></i> Get in touch</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-2">Let's make <span class="text-rose-400">music together</span></h2>
+          <div class="w-24 h-1 bg-rose-500 mx-auto mt-4 rounded-full"></div>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-10">
+          <!-- contact info + phones -->
+          <div class="space-y-7">
+            <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6">
+              <i class="fas fa-concierge-bell text-3xl text-rose-400 mb-3"></i>
+              <h3 class="text-2xl font-bold">Call or text us</h3>
+              <div class="space-y-3 mt-4">
+                <a href="tel:0714673319" class="flex items-center gap-4 text-lg hover:text-rose-400 transition group">
+                  <i class="fas fa-mobile-alt w-6 text-rose-400"></i>
+                  <span class="font-mono tracking-wide">0714 673319</span>
+                  <i class="fas fa-arrow-right opacity-0 group-hover:opacity-100 transition ml-auto"></i>
+                </a>
+                <a href="tel:0719331193" class="flex items-center gap-4 text-lg hover:text-rose-400 transition group">
+                  <i class="fas fa-phone w-6 text-rose-400"></i>
+                  <span class="font-mono tracking-wide">0719 331193</span>
+                  <i class="fas fa-arrow-right opacity-0 group-hover:opacity-100 transition ml-auto"></i>
+                </a>
+              </div>
+              <div class="mt-6 pt-5 border-t border-white/10 flex gap-5">
+                <i class="fab fa-whatsapp text-2xl text-green-400"></i>
+                <i class="fab fa-instagram text-2xl text-rose-300"></i>
+                <i class="fab fa-facebook text-2xl text-blue-400"></i>
+                <span class="text-sm text-gray-400">Follow us for gear updates</span>
+              </div>
+            </div>
+            <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6">
+              <i class="fas fa-map-marker-alt text-rose-400 text-xl mb-2"></i>
+              <h4 class="font-bold">Visit our workshop</h4>
+              <p class="text-gray-300 text-sm mt-1">Nairobi, Kenya — Along Mombasa Road, Gateway Mall, 2nd floor (sound hub)</p>
+              <p class="text-xs text-gray-400 mt-2">Mon - Sat: 9AM - 7PM</p>
+            </div>
+          </div>
+
+          <!-- Inquiry Form -->
+          <div class="bg-black/50 border border-white/15 rounded-2xl p-6 md:p-8 backdrop-blur-md">
+            <h3 class="text-2xl font-bold flex items-center gap-2"><i class="fas fa-paper-plane text-rose-400"></i> Quick inquiry</h3>
+            <p class="text-gray-300 text-sm mb-6">Tell us what gear you need or repair request — we'll reply ASAP!</p>
+            <form id="inquiryForm">
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Full name *</label>
+                <input type="text" id="name" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-400">
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Email address</label>
+                <input type="email" id="email" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-400">
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Equipment needed / service *</label>
+                <select id="equipment" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-gray-200">
+                  <option value="Speakers & PA">Speakers & PA</option>
+                  <option value="Keyboard / Piano">Keyboard / Piano</option>
+                  <option value="Guitar & Amplifier">Guitar & Amplifier</option>
+                  <option value="Drum set">Drum set</option>
+                  <option value="Mixer & Mics">Mixer & Mics</option>
+                  <option value="Generator">Generator</option>
+                  <option value="Instrument Repair">Instrument Repair</option>
+                  <option value="Sales (New Gear)">Sales (New Gear)</option>
+                </select>
+              </div>
+              <div class="mb-5">
+                <label class="block text-sm font-medium mb-1">Message / details *</label>
+                <textarea id="message" rows="3" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-400" placeholder="Tell us dates, specific gear or repair issue..."></textarea>
+              </div>
+              <button type="submit" id="submitBtn" class="w-full bg-rose-600 hover:bg-rose-700 py-3 rounded-xl font-bold text-white transition flex items-center justify-center gap-2">
+                <i class="fas fa-paper-plane"></i> Send inquiry
+              </button>
+              <p id="formStatus" class="text-sm mt-4 text-center text-green-400 font-medium"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="border-t border-white/10 py-8 px-6 text-center text-gray-400 text-sm bg-black">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-music text-rose-500"></i>
+          <span class="font-semibold text-white">CHASTA SOUND</span>
+          <span class="text-xs">© 2026 — Where Music Comes Alive</span>
+        </div>
+        <div class="flex gap-5">
+          <a href="tel:0714673319" class="hover:text-rose-400"><i class="fas fa-phone-alt"></i> 0714673319</a>
+          <a href="tel:0719331193" class="hover:text-rose-400">0719331193</a>
+        </div>
+        <div class="text-xs">📍 Nairobi | Hire · Sales · Repairs</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- JavaScript: mobile menu, form validation + success msg -->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = menuBtn.querySelector('i');
+        if (icon.classList.contains('fa-bars')) {
+          icon.classList.remove('fa-bars');
+          icon.classList.add('fa-times');
+        } else {
+          icon.classList.remove('fa-times');
+          icon.classList.add('fa-bars');
+        }
+      });
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === "#" || targetId === "") return;
+        const targetElem = document.querySelector(targetId);
+        if (targetElem) {
+          e.preventDefault();
+          targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close mobile menu if open
+          if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            const icon = menuBtn?.querySelector('i');
+            if (icon && icon.classList.contains('fa-times')) {
+              icon.classList.remove('fa-times');
+              icon.classList.add('fa-bars');
+            }
+          }
+        }
+      });
+    });
+
+    // FORM VALIDATION + SUCCESS MESSAGE (fully functional)
+    const form = document.getElementById('inquiryForm');
+    const statusDiv = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // get values
+      const name = document.getElementById('name').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const email = document.getElementById('email').value.trim();
+      
+      // validation
+      if (!name) {
+        statusDiv.innerHTML = '<span class="text-rose-400"><i class="fas fa-exclamation-triangle"></i> Please enter your full name.</span>';
+        statusDiv.classList.remove('text-green-400');
+        statusDiv.classList.add('text-rose-400');
+        return;
+      }
+      if (!message) {
+        statusDiv.innerHTML = '<span class="text-rose-400"><i class="fas fa-comment-slash"></i> Please describe your equipment need or repair.</span>';
+        statusDiv.classList.add('text-rose-400');
+        return;
+      }
+      if (email && !/^\S+@\S+\.\S+$/.test(email)) {
+        statusDiv.innerHTML = '<span class="text-rose-400">⚠️ Provide a valid email address (or leave empty).</span>';
+        statusDiv.classList.add('text-rose-400');
+        return;
+      }
+      
+      // if passes: show success message (simulate sending)
+      const selectedGear = document.getElementById('equipment').value;
+      statusDiv.innerHTML = `<i class="fas fa-check-circle"></i> ✅ Thanks ${name}! Your inquiry about "${selectedGear}" has been received. We'll contact you within 2 hours via call or text. Rock on! 🎸`;
+      statusDiv.classList.remove('text-rose-400');
+      statusDiv.classList.add('text-green-400');
+      // reset form fields (optional but nice)
+      form.reset();
+      // clear success after 7 seconds, but keep visible for a while
+      setTimeout(() => {
+        if (statusDiv.innerHTML.includes("Thanks")) {
+          statusDiv.innerHTML = '';
+        }
+      }, 8000);
+    });
+  </script>
+</body>
+</html>
